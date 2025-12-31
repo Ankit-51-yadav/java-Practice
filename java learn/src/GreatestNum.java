@@ -1,0 +1,22 @@
+import java.util.Scanner;
+// create a program that determines the greatest of the three numbers.
+public class GreatestNum {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter num1:");
+        float num1 = sc.nextFloat();
+        System.out.print("Enter num2:");
+        float num2 = sc.nextFloat();
+        System.out.print("Enter num3:");
+        float num3 = sc.nextFloat();
+
+        if (num1 > num2 && num1 > num3) {
+            System.out.println("The greatest num is " + num1);
+        } else if (num2 > num1 && num2 > num3) {
+            System.out.println("The greatest num is " + num2);
+        } else {
+            System.out.println("The greatest num is " + num3);
+
+        }
+    }
+}
